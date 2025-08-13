@@ -24,6 +24,8 @@ weatherForm.addEventListener("submit", async event => {
     else{
         displayError("Please enter a city");
     }
+    
+    document.querySelector('footer').style.marginTop = '2rem';
 });
 
 async function getWeatherData(city){
@@ -108,4 +110,7 @@ function displayError(message){
     card.style.display = "flex";
     card.appendChild(errorDisplay);
 }
+
+// Set the current year in the footer
+document.getElementById('year').textContent = new Date().getFullYear();
 
